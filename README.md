@@ -1,4 +1,8 @@
-![GitHub Space Shooter](game.gif)
+ ![GitHub Space Shooter](game.gif)
+
+ <img width="1680" height="720" alt="Ha-VvPeXoAAxYL5" src="https://github.com/user-attachments/assets/04a1d5b5-44d0-4262-a9b2-de95f051d183" />
+
+
 [![My Skills](https://skillicons.dev/icons?i=typescript,nextjs,django,python,electron,js,react,nestjs,tailwind,angular,nodejs,unreal,supabase)](https://skillicons.dev)
 
 
@@ -9,9 +13,6 @@
 ✔ I’m happy to collaborate with any <strong>Open - Source contribution</strong><br>
 ✔ Ask me about anything, I am happy to help and also learn new things<br><br>
 
-[![Moonixt GitHub stats-Dark](https://github-readme-stats.vercel.app/api?username=moonixt&show_icons=true&theme=dark#gh-dark-mode-only)](https://github.com/anuraghazra/github-readme-stats#gh-dark-mode-only)
-
-<br>
 
 
 
